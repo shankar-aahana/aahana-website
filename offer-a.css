@@ -1,5 +1,5 @@
 /* offer-a.css: loft and referral price sheets, Direction A */
-:root{--ivory:#EEE9DA;--brown:#463331;--sand:#7A5741;--leaf:#C6ECA9;--clay:#C4AC9D;--card:#F6F2E8;--line:#DED7C6;
+:root{--ivory:#EEE9DA;--brown:#463331;--sand:#7A5741;--leaf:#C7EDA9;--clay:#C4AC9D;--card:#F6F2E8;--line:#DED7C6;
 --sans:'Satoshi','Social','Avenir Next','Inter','Helvetica Neue',system-ui,sans-serif;--mono:'Social Mono',ui-monospace,'SF Mono',Menlo,monospace;--noise:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.27 0 0 0 0 0.2 0 0 0 0 0.19 0 0 0 0.22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 body{font-family:var(--sans);background:var(--ivory);color:var(--brown);-webkit-text-size-adjust:100%;line-height:1.5}
@@ -11,8 +11,8 @@ a{color:inherit}
 .oHero{position:relative;overflow:hidden;color:var(--ivory);padding:28px 24px 64px;
  background:linear-gradient(180deg,rgba(70,51,49,.55),rgba(70,51,49,.92)),url('gradient-2-wide.jpg') center/cover,#463331}
 .oHero::before{content:'';position:absolute;inset:0;opacity:.35;background-image:var(--noise);pointer-events:none}
-.oRing{position:absolute;right:-120px;top:-60px;width:420px;height:420px;border-radius:50%;border:1px solid rgba(198,236,169,.35);
- box-shadow:0 0 0 40px rgba(198,236,169,.05),0 0 0 41px rgba(198,236,169,.2),0 0 0 100px rgba(198,236,169,.03),0 0 0 101px rgba(198,236,169,.12);pointer-events:none}
+.oRing{position:absolute;right:-120px;top:-60px;width:420px;height:420px;border-radius:50%;border:1px solid rgba(199,237,169,.35);
+ box-shadow:0 0 0 40px rgba(199,237,169,.05),0 0 0 41px rgba(199,237,169,.2),0 0 0 100px rgba(199,237,169,.03),0 0 0 101px rgba(199,237,169,.12);pointer-events:none}
 .oTop{position:relative;max-width:880px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
 .oMark{font-size:30px;font-weight:400;letter-spacing:-.01em;color:var(--leaf);text-decoration:none}
 .oTop nav{display:flex;gap:6px}
@@ -40,7 +40,7 @@ main{max-width:880px;margin:0 auto;padding:56px 24px 0}
 /* price groups */
 .oGroup{margin-bottom:44px}
 .oGroup h2{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;font-weight:300;font-size:clamp(26px,3.4vw,34px);letter-spacing:-.01em;margin-bottom:16px}
-.oGroup h2 small{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--sand);padding:6px 12px;border-radius:999px;background:rgba(198,236,169,.5)}
+.oGroup h2 small{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--sand);padding:6px 12px;border-radius:999px;background:rgba(199,237,169,.5)}
 .oList{display:grid;gap:10px}
 .oItem{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;align-items:center;background:var(--card);border-radius:18px;padding:18px 22px;box-shadow:0 14px 30px -26px rgba(70,51,49,.7)}
 .oName a{font-size:19px;font-weight:400;text-decoration:none;border-bottom:1px solid rgba(122,87,65,.3)}
@@ -60,7 +60,7 @@ main{max-width:880px;margin:0 auto;padding:56px 24px 0}
 /* notes */
 .oNotes{margin:8px 0 56px;padding:22px 24px;border-radius:18px;border:1px solid var(--line);font-size:13.5px;line-height:1.6;color:#5c463e}
 .oNotes p+p{margin-top:8px}
-.oNotes p:target{background:rgba(198,236,169,.6);border-radius:8px;padding:4px 8px;margin-left:-8px}
+.oNotes p:target{background:rgba(199,237,169,.6);border-radius:8px;padding:4px 8px;margin-left:-8px}
 
 /* book band */
 .oBook{position:relative;isolation:isolate;margin:0 calc(50% - 50vw);padding:64px calc(50vw - 50%) 72px;text-align:center;

@@ -25,8 +25,8 @@
   <link rel="preload" as="font" type="font/woff2" href="cairo-latin-400-normal.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="spectral-latin-300-normal.woff2" crossorigin>
   <link rel="stylesheet" href="fonts.css?v=20261127">
-  <link rel="stylesheet" href="footer.css?v=20261127">
-  <link rel="stylesheet" href="nav.css?v=20261124">
+  <link rel="stylesheet" href="footer.css?v=20261130">
+  <link rel="stylesheet" href="nav.css?v=20261130">
   <style>:root {
       --ivory: #EEE9DA; --espresso: #463331; --deep: #463331;
       --section-dark: #7A5741; --clay: #C4AC9D; --rose: #7A5741;
@@ -350,17 +350,17 @@ p.body:last-child { margin-bottom: 0; }
     ]
   }
   </script>
-  <link rel="stylesheet" href="brand-a.css?v=40">
+  <link rel="stylesheet" href="brand-a.css?v=41">
 <style id="precision-a">
 .hero { position: relative; overflow: hidden; }
 .hero > *:not(.pGeo) { position: relative; z-index: 1; }
 .pGeo { position: absolute; right: -60px; top: 50%; width: min(560px, 48vw); transform: translateY(-46%); z-index: 0; overflow: visible; pointer-events: none; }
-.pGeo circle { fill: none; stroke: rgba(198,236,169,.22); stroke-width: 1; }
-.pGeo .pGeo-dash { stroke-dasharray: 3 7; stroke: rgba(198,236,169,.4); }
+.pGeo circle { fill: none; stroke: rgba(199,237,169,.22); stroke-width: 1; }
+.pGeo .pGeo-dash { stroke-dasharray: 3 7; stroke: rgba(199,237,169,.4); }
 .pGeo-spin { transform-origin: 300px 300px; animation: pSpin 90s linear infinite; }
-.pGeo-tri { fill: rgba(198,236,169,.04); stroke: rgba(198,236,169,.55); stroke-width: 1.2; }
-.pGeo .pGeo-core, .pGeo .pGeo-node { fill: #C6ECA9; stroke: none; }
-.pGeo .pGeo-core { filter: drop-shadow(0 0 10px rgba(198,236,169,.8)); }
+.pGeo-tri { fill: rgba(199,237,169,.04); stroke: rgba(199,237,169,.55); stroke-width: 1.2; }
+.pGeo .pGeo-core, .pGeo .pGeo-node { fill: #C7EDA9; stroke: none; }
+.pGeo .pGeo-core { filter: drop-shadow(0 0 10px rgba(199,237,169,.8)); }
 @keyframes pSpin { to { transform: rotate(360deg); } }
 @media (max-width: 760px) { .pGeo { width: 360px; right: -140px; top: 62%; opacity: .55; } }
 
@@ -368,12 +368,12 @@ p.body:last-child { margin-bottom: 0; }
 .pLayers { display: grid; grid-template-columns: minmax(0, 420px) minmax(0, 1fr); gap: 56px; align-items: center; }
 .pRings { width: 100%; overflow: visible; }
 .pRings circle { fill: rgba(238,233,218,.025); stroke: rgba(238,233,218,.28); stroke-width: 1; transition: stroke .4s, fill .4s, stroke-width .4s; }
-.pRings circle.is-on { stroke: #C6ECA9; stroke-width: 2.4; fill: rgba(198,236,169,.08); }
+.pRings circle.is-on { stroke: #C7EDA9; stroke-width: 2.4; fill: rgba(199,237,169,.08); }
 .pRings text { font-family: "Social Mono", ui-monospace, monospace; font-size: 12px; letter-spacing: .18em; fill: rgba(238,233,218,.5); text-anchor: middle; transition: fill .4s; }
-.pRings text.is-on { fill: #C6ECA9; }
+.pRings text.is-on { fill: #C7EDA9; }
 .pLayers .together-steps { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 12px !important; }
 .pLayers .together-step { cursor: pointer; transition: border-color .3s, background .3s; }
-.pLayers .together-step.is-on { border-color: rgba(198,236,169,.7) !important; background: rgba(198,236,169,.08); }
+.pLayers .together-step.is-on { border-color: rgba(199,237,169,.7) !important; background: rgba(199,237,169,.08); }
 @media (max-width: 900px) {
   .pLayers { grid-template-columns: 1fr; gap: 28px; }
   .pRings { max-width: 340px; margin: 0 auto; }
@@ -391,13 +391,13 @@ p.body:last-child { margin-bottom: 0; }
   font-family: 'Social Mono', ui-monospace, monospace; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: #EEE9DA;
   background: rgba(40,26,22,.72); padding: 5px 10px 5px 6px; border-radius: 999px; backdrop-filter: blur(4px); }
 .pPin.r { transform: translate(calc(-100% + 6px), -50%); flex-direction: row-reverse; padding: 5px 6px 5px 10px; }
-.pPin i { width: 9px; height: 9px; border-radius: 50%; background: #C6ECA9; box-shadow: 0 0 0 4px rgba(198,236,169,.25); animation: pPulse 2.4s ease-in-out infinite; }
-@keyframes pPulse { 50% { box-shadow: 0 0 0 8px rgba(198,236,169,0); } }
+.pPin i { width: 9px; height: 9px; border-radius: 50%; background: #C7EDA9; box-shadow: 0 0 0 4px rgba(199,237,169,.25); animation: pPulse 2.4s ease-in-out infinite; }
+@keyframes pPulse { 50% { box-shadow: 0 0 0 8px rgba(199,237,169,0); } }
 .pScan-tag { position: absolute; top: 16px; z-index: 3; font-family: 'Social Mono', ui-monospace, monospace; font-size: 10px; letter-spacing: .16em; text-transform: uppercase;
   padding: 6px 12px; border-radius: 999px; background: rgba(238,233,218,.85); color: #463331; }
-.pScan-tag.l { left: 16px; } .pScan-tag.r { right: 16px; background: rgba(40,26,22,.75); color: #C6ECA9; }
-.pScan-handle { position: absolute; top: 0; bottom: 0; left: var(--pos); width: 2px; margin-left: -1px; background: #C6ECA9; z-index: 2; pointer-events: none; }
-.pScan-handle span { position: absolute; top: 50%; left: 50%; width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%; background: #C6ECA9; box-shadow: 0 6px 18px rgba(40,26,22,.4); }
+.pScan-tag.l { left: 16px; } .pScan-tag.r { right: 16px; background: rgba(40,26,22,.75); color: #C7EDA9; }
+.pScan-handle { position: absolute; top: 0; bottom: 0; left: var(--pos); width: 2px; margin-left: -1px; background: #C7EDA9; z-index: 2; pointer-events: none; }
+.pScan-handle span { position: absolute; top: 50%; left: 50%; width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%; background: #C7EDA9; box-shadow: 0 6px 18px rgba(40,26,22,.4); }
 .pScan-handle span::before, .pScan-handle span::after { content: ''; position: absolute; top: 50%; width: 0; height: 0; border: 6px solid transparent; margin-top: -6px; }
 .pScan-handle span::before { left: 8px; border-right-color: #463331; } .pScan-handle span::after { right: 8px; border-left-color: #463331; }
 .pScan-range { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; z-index: 4; }

@@ -146,7 +146,7 @@ function page(pathname, wrong) {
   .card { width: 100%; max-width: 420px; }
   .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 44px; }
   .mark {
-    width: 119px; height: 30px; flex: 0 0 auto; background-color: #C6ECA9;
+    width: 119px; height: 30px; flex: 0 0 auto; background-color: #C7EDA9;
     -webkit-mask: url(/aahana-logo.svg) no-repeat center / contain;
             mask: url(/aahana-logo.svg) no-repeat center / contain;
   }

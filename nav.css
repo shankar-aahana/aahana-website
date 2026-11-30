@@ -59,7 +59,7 @@ nav.scrolled {
 .nav-name {
   font-family: 'Satoshi','Social','Avenir Next','Inter','Helvetica Neue',system-ui,sans-serif;
   font-size: 30px; font-weight: 500;
-  color: #C6ECA9; letter-spacing: -.005em;
+  color: #C7EDA9; letter-spacing: -.005em;
   text-transform: none;
   line-height: 1;
 }
@@ -88,7 +88,7 @@ nav.scrolled {
   border: 1px solid transparent;
   font-family: 'Social Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
   font-size: 12px; font-weight: 400; letter-spacing: .1em;
-  text-transform: uppercase; color: #C6ECA9;
+  text-transform: uppercase; color: #C7EDA9;
   text-decoration: none; white-space: nowrap;
   transition: color .2s, border-color .2s;
   text-shadow: none;
@@ -98,7 +98,7 @@ nav.scrolled {
    keyboard focus brighten the text only, so the ring keeps one meaning. */
 .nav-item.current > .nav-link {
   color: var(--ivory);
-  border-color: #C6ECA9;
+  border-color: #C7EDA9;
 }
 .nav-links a:hover,
 .nav-links a:focus-visible,
@@ -107,7 +107,7 @@ nav.scrolled {
 .nav-item { position: relative; }
 .nav-link { cursor: pointer; display: inline-flex; align-items: center; gap: 7px; }
 .chevron {
-  font-size: 9px; line-height: 1; color: #C6ECA9;
+  font-size: 9px; line-height: 1; color: #C7EDA9;
   transition: transform .2s; display: inline-block;
 }
 .nav-item.current > .nav-link .chevron { color: var(--ivory); }
@@ -197,9 +197,9 @@ nav.scrolled {
   text-decoration: none; text-shadow: none;
   transition: background .2s, color .2s, border-color .2s;
 }
-.nav-pill--leaf  { border: 1px solid #C6ECA9; }
+.nav-pill--leaf  { border: 1px solid #C7EDA9; }
 .nav-pill--ivory { border: 1px solid rgba(238,233,218,.6); }
-.nav-pill--leaf:hover  { background: #C6ECA9; color: #2C3D1C; }
+.nav-pill--leaf:hover  { background: #C7EDA9; color: #2C3D1C; }
 .nav-pill--ivory:hover { background: var(--ivory); color: var(--deep); }
 
 /* The old square outline. Kept as an alias so any page still writing

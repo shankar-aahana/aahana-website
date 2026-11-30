@@ -21,7 +21,7 @@
   --sans: 'Satoshi','Social','Avenir Next','Inter','Helvetica Neue',system-ui,sans-serif;
   --serif: 'Satoshi','Social','Avenir Next','Inter','Helvetica Neue',system-ui,sans-serif;
   --mono: 'Social Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace;
-  --leaf: #C6ECA9;
+  --leaf: #C7EDA9;
 }
 
 * , *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
