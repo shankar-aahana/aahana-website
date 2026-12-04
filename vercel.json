@@ -35,6 +35,16 @@
       "source": "/care-exosomes",
       "destination": "/care.html",
       "permanent": true
+    },
+    {
+      "source": "/skin-dna-testing-explained",
+      "destination": "/journal",
+      "permanent": true
+    },
+    {
+      "source": "/skin-dna-testing-explained.html",
+      "destination": "/journal",
+      "permanent": true
     }
   ],
   "headers": [

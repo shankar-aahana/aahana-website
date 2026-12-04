@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="32x32">
+  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+  <meta name="theme-color" content="#463331">
+  <title>Your Video Visit: What to Expect | Aahana</title>
+  <meta name="description" content="How to prepare for and join your Aahana video visit.">
+  <link rel="preload" as="font" type="font/woff2" href="cairo-latin-400-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="spectral-latin-300-normal.woff2" crossorigin>
+  <link rel="stylesheet" href="fonts.css?v=20261127">
+  <link rel="stylesheet" href="care.css">
+  <link rel="stylesheet" href="brand-a.css?v=41">
+</head>
+<body>
+<main id="main">
+
+  <header class="sheet-head">
+    <a class="brand" href="/">
+      <span class="brand-name"><span class="aLogo" role="img" aria-label="Aahana"></span></span>
+      <span class="brand-sub">Medical Aesthetics</span>
+    </a>
+    <p class="eyebrow">Care instructions</p>
+    <h1>Your video visit</h1>
+    <p class="dek">Hair loss, skin conditions, sexual health and weight care, from wherever you are.</p>
+    <p class="forpatients">For patients of Aahana Medical Aesthetics. If something does not match what you were told in person, what you were told in person is right. Call before you act on anything here.</p>
+    <p class="alsonote">Having more than one thing done? <a href="care.html">All care
+      instructions</a> has every treatment on one page.</p>
+  </header>
+
+  <div class="sheet single">
+    <details class="sec">
+      <summary><h2 class="sectitle">Before your visit</h2></summary>
+      <div class="secbody">
+      <ul>
+        <li>Fill out your health forms. The link is in your confirmation email.</li>
+        <li>Make a list of every medication and supplement you take, and anything you've tried for this concern.</li>
+        <li>For hair loss: take clear photos of your hairline, part and crown in good light.</li>
+        <li>For a skin condition: take photos of the area in daylight, one up close and one from further back.</li>
+        <li>Know which pharmacy you'd like us to send prescriptions to.</li>
+      </ul></div>
+    </details>
+
+    <details class="sec">
+      <summary><h2 class="sectitle">The day of your visit</h2></summary>
+      <div class="secbody">
+      <ul>
+        <li>Join from a quiet, private place with good light, on a phone or computer with a camera.</li>
+        <li>A few minutes before your time, open <a href="https://doxy.me/aahana/video" target="_blank" rel="noopener">doxy.me/aahana/video</a> and check in. No app or account needed.</li>
+        <li>Have your ID, your photos and your medication list nearby.</li>
+      </ul></div>
+    </details>
+
+    <details class="sec">
+      <summary><h2 class="sectitle">After your visit</h2></summary>
+      <div class="secbody">
+      <ul>
+        <li>Any prescription goes straight to your pharmacy.</li>
+        <li>Your plan and next steps are in your visit summary.</li>
+        <li>Book a follow-up anytime at <a href="https://book.aahanasf.com/book">aahanasf.com/book</a>.</li>
+      </ul></div>
+    </details>
+
+    <details class="sec urgent" open>
+      <summary><h2 class="sectitle">When to reach us</h2></summary>
+      <div class="secbody">
+      <p>Text or call 415-691-7603 if something feels wrong after starting a new medication. For chest pain, trouble breathing, or swelling of the face, lips or throat, call 911.</p></div>
+    </details>
+
+  </div>
+
+  <nav class="backnav">
+    <button type="button" id="openall">Open all</button>
+    <button type="button" id="closeall">Close all</button>
+    <button type="button" id="printme">Print this page</button>
+    <a href="care.html">All care instructions</a>
+  </nav>
+
+  <footer class="sheet-foot">
+    <h2>Reaching us</h2>
+    <p>Email <a href="mailto:hello@aahanaskin.com">hello@aahanaskin.com</a>.</p>
+    <p class="urgentnote"><strong>If this is a medical emergency, call 911.</strong> Do not wait to
+      hear back from us. Sudden vision change, skin that turns white or dusky and is painful out of
+      proportion, difficulty breathing or swallowing, or a spreading hot red area with fever all
+      need to be seen immediately rather than emailed about.</p>
+    <p class="meta"><a href="/">aahanasf.com</a> &middot; Aahana Medical Aesthetics &middot;
+      2175 3rd Street, Unit C1, San Francisco CA 94107 &middot; Revised 3 December 2026</p>
+    <p class="meta">These instructions are general and cannot account for your individual history,
+      medications or skin. They do not replace the instructions given to you at your appointment.</p>
+  </footer>
+</main>
+<script>
+(function () {
+  function setAll(open) {
+    document.querySelectorAll('details.sec').forEach(function (d) { d.open = open; });
+  }
+  document.getElementById('openall').addEventListener('click', function () { setAll(true); });
+  document.getElementById('closeall').addEventListener('click', function () { setAll(false); });
+  document.getElementById('printme').addEventListener('click', function () { window.print(); });
+  /* A printed sheet shows everything, whatever is open on screen. */
+  window.addEventListener('beforeprint', function () { setAll(true); });
+})();
+</script>
+<script src="care-one.js?v=1"></script>
+</body>
+</html>

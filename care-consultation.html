@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="32x32">
+  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+  <meta name="theme-color" content="#463331">
+  <title>Your Consultation: What to Expect | Aahana</title>
+  <meta name="description" content="What to prepare for your Aahana consultation and what happens on the day.">
+  <link rel="preload" as="font" type="font/woff2" href="cairo-latin-400-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="spectral-latin-300-normal.woff2" crossorigin>
+  <link rel="stylesheet" href="fonts.css?v=20261127">
+  <link rel="stylesheet" href="care.css">
+  <link rel="stylesheet" href="brand-a.css?v=41">
+</head>
+<body>
+<main id="main">
+
+  <header class="sheet-head">
+    <a class="brand" href="/">
+      <span class="brand-name"><span class="aLogo" role="img" aria-label="Aahana"></span></span>
+      <span class="brand-sub">Medical Aesthetics</span>
+    </a>
+    <p class="eyebrow">Care instructions</p>
+    <h1>Your consultation</h1>
+    <p class="dek">What to prepare, and what happens at your first visit.</p>
+    <p class="forpatients">For patients of Aahana Medical Aesthetics. If something does not match what you were told in person, what you were told in person is right. Call before you act on anything here.</p>
+    <p class="alsonote">Having more than one thing done? <a href="care.html">All care
+      instructions</a> has every treatment on one page.</p>
+  </header>
+
+  <div class="sheet single">
+    <details class="sec">
+      <summary><h2 class="sectitle">Before your visit</h2></summary>
+      <div class="secbody">
+      <p>There's nothing special to prepare. Keep doing your usual skincare routine, so we see your skin as it normally is.</p>
+      <h3 class="subhead">Have ready</h3>
+      <ul>
+        <li>A list of the skincare products you use now, or photos of them. No need to bring the products.</li>
+        <li>A list of your current medications and supplements.</li>
+        <li>Anything you've tried for your skin before, and how it went.</li>
+      </ul>
+      <p>Fill in your health intake before you come. The link is in your booking email, and you can also find it when you sign in at <a href="https://book.aahanasf.com/visits">book.aahanasf.com</a>.</p></div>
+    </details>
+
+    <details class="sec">
+      <summary><h2 class="sectitle">The day itself</h2></summary>
+      <div class="secbody">
+      <ul>
+        <li>Please don't wear makeup.</li>
+        <li>Do everything else you normally would: cleanse, moisturize, apply your serums and wear sunscreen.</li>
+        <li>Before imaging, we gently cleanse your face and remove any skincare products, so the images are accurate.</li>
+      </ul></div>
+    </details>
+
+    <details class="sec">
+      <summary><h2 class="sectitle">What to expect</h2></summary>
+      <div class="secbody">
+      <ul>
+        <li><strong>Aura 3D imaging.</strong> A detailed scan of your skin's texture, tone, pigment, redness and pores. It takes a few minutes and doesn't hurt.</li>
+        <li><strong>Facial analysis.</strong> We go through your images with you and look at your skin and features together.</li>
+        <li><strong>Your health history.</strong> We review your intake, including medications, allergies and past treatments.</li>
+        <li><strong>Your plan.</strong> You talk through your goals with your provider and leave with a plan, with clear reasons for each recommendation. You can book any of it right after. Nothing is done that day unless you want it to be and it's safe to start.</li>
+      </ul></div>
+    </details>
+
+  </div>
+
+  <nav class="backnav">
+    <button type="button" id="openall">Open all</button>
+    <button type="button" id="closeall">Close all</button>
+    <button type="button" id="printme">Print this page</button>
+    <a href="care.html">All care instructions</a>
+  </nav>
+
+  <footer class="sheet-foot">
+    <h2>Reaching us</h2>
+    <p>Email <a href="mailto:hello@aahanaskin.com">hello@aahanaskin.com</a>.</p>
+    <p class="meta"><a href="/">aahanasf.com</a> &middot; Aahana Medical Aesthetics &middot;
+      2175 3rd Street, Unit C1, San Francisco CA 94107 &middot; Revised 3 December 2026</p>
+    <p class="meta">These instructions are general and cannot account for your individual history,
+      medications or skin. They do not replace the instructions given to you at your appointment.</p>
+  </footer>
+</main>
+<script>
+(function () {
+  function setAll(open) {
+    document.querySelectorAll('details.sec').forEach(function (d) { d.open = open; });
+  }
+  document.getElementById('openall').addEventListener('click', function () { setAll(true); });
+  document.getElementById('closeall').addEventListener('click', function () { setAll(false); });
+  document.getElementById('printme').addEventListener('click', function () { window.print(); });
+  /* A printed sheet shows everything, whatever is open on screen. */
+  window.addEventListener('beforeprint', function () { setAll(true); });
+})();
+</script>
+<script src="care-one.js?v=1"></script>
+</body>
+</html>
