@@ -45,6 +45,16 @@
       "source": "/skin-dna-testing-explained.html",
       "destination": "/journal",
       "permanent": true
+    },
+    {
+      "source": "/testosterone-estrogen-skin.html",
+      "destination": "/journal",
+      "permanent": true
+    },
+    {
+      "source": "/testosterone-estrogen-skin",
+      "destination": "/journal",
+      "permanent": true
     }
   ],
   "headers": [

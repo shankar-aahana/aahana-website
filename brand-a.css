@@ -160,7 +160,6 @@ body:not(:has(.keyband)) .section-cta .cta-btn { background: #463331 !important;
 .journal-body a[href="skin-microbiome-well-aging.html"] > :first-child { background-image: url('dbk-skin-microbiome-well-aging.jpg') !important; }
 .journal-body a[href="skinvive-or-filler.html"] > :first-child { background-image: url('dbk-skinvive-or-filler.jpg') !important; }
 .journal-body a[href="structural-aging-vs-surface-aging.html"] > :first-child { background-image: url('dbk-structural-aging-vs-surface-aging.jpg') !important; }
-.journal-body a[href="testosterone-estrogen-skin.html"] > :first-child { background-image: url('dbk-testosterone-estrogen-skin.jpg') !important; }
 .journal-body a[href="vata-skin-dryness-sensitivity.html"] > :first-child { background-image: url('dbk-vata-skin-dryness-sensitivity.jpg') !important; }
 
 /* 5. Daybreak filter bar: one floating row of chips ------------------ */
@@ -791,3 +790,6 @@ h3.stepsub { margin-top: 40px !important; margin-bottom: 12px !important; font-s
 :root { --body: 'Social', 'Satoshi', 'Avenir Next', 'Helvetica Neue', system-ui, sans-serif; }
 :is(p, li, dd, td, blockquote, figcaption):not(.xPull p, .aDr-name, .aRing-claim, .xQuiz-q, .aDr-card-top, .aDr-kicker, .aHero-kicker, .aHero-meta, .aLabel, .aRing-tag, .aWait-label, .eyebrow, .f-loc, .oKick, .oLabel, .sCar-count, .svCat-kicker, .svLabel, .txlink) { font-family: var(--body) !important; }
 :is(p, li, dd, td, blockquote, figcaption) :is(strong, b) { font-family: 'Satoshi', sans-serif; font-weight: 500; }
+
+/* PRP not offered yet (8 Dec 2026) */
+.soon-note { display:inline-block; margin-top:1rem; padding:.45rem .9rem; border:1px solid rgba(238,233,218,.5); border-radius:999px; font-size:.85rem; letter-spacing:.02em; color:inherit; }
