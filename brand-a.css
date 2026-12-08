@@ -792,4 +792,4 @@ h3.stepsub { margin-top: 40px !important; margin-bottom: 12px !important; font-s
 :is(p, li, dd, td, blockquote, figcaption) :is(strong, b) { font-family: 'Satoshi', sans-serif; font-weight: 500; }
 
 /* PRP not offered yet (8 Dec 2026) */
-.soon-note { display:inline-block; margin-top:1rem; padding:.45rem .9rem; border:1px solid rgba(238,233,218,.5); border-radius:999px; font-size:.85rem; letter-spacing:.02em; color:inherit; }
+.article-hero .soon-note, .soon-note { display:block; width:fit-content; margin-top:1.1rem; padding:.45rem 1rem; border:1px solid rgba(238,233,218,.5); border-radius:18px; font-size:.85rem; letter-spacing:.02em; color:#EEE9DA !important; }
