@@ -71,7 +71,7 @@
         { label: 'Dermal fillers',  href: 'dermal-fillers.html' },
         { label: 'Biostimulators',  href: 'biostimulators.html' },
         { label: 'SkinVive',        href: 'skinvive.html' },
-        { label: 'PRP',             href: 'prp.html' },
+        { label: 'PRP (coming soon)', href: 'prp.html' },
         { label: 'Skin quality',      href: 'prp-skin.html', sub: true },
         { label: 'Under the eye',     href: 'prp-under-eye.html', sub: true },
         { label: 'Hair restoration',  href: 'prp-hair.html', sub: true },
@@ -83,7 +83,7 @@
         { label: 'Microneedling',      href: 'microneedling.html' }
       ] },
     { group: 'Aesthetician services', links: [
-        { label: 'Hydrafacial',  href: 'hydrafacial.html' },
+        { label: 'Hydrafacial (coming soon)',  href: 'hydrafacial.html' },
         { label: 'VI Peel',      href: 'vi-peel.html' }
       ] },
     { group: 'Medical programs', links: [
