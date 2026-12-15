@@ -15,8 +15,8 @@
 html,body{height:100%}
 body{background:var(--ivory);color:var(--brown);font-family:Social,system-ui,sans-serif;overflow:hidden}
 .wrap{display:grid;grid-template-columns:38% 62%;height:100vh}
-.left{position:relative;background:var(--brown) url(tx-aura-3d-imaging-hero.jpg) center 30%/cover;color:var(--ivory);display:flex;flex-direction:column;justify-content:space-between;padding:4.2vh 3.2vw}
-.left:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(70,51,49,.55) 0%,rgba(70,51,49,.15) 35%,rgba(70,51,49,.92) 78%)}
+.left{position:relative;background:var(--brown);color:var(--ivory);display:flex;flex-direction:column;justify-content:space-between;padding:4.2vh 3.2vw}
+.left:before{content:"";position:absolute;left:0;right:0;top:0;height:60%;background:linear-gradient(180deg,rgba(70,51,49,.5) 0%,rgba(70,51,49,0) 28%,rgba(70,51,49,0) 70%,#463331 100%),url(brand-wide.jpg) 34% 55%/cover no-repeat}
 .left>*{position:relative}
 .logo{width:13vw;aspect-ratio:298.17/75.36;background:var(--leaf);-webkit-mask:url(aahana-logo.svg) center/contain no-repeat;mask:url(aahana-logo.svg) center/contain no-repeat}
 .mono{font-family:SocialMono,monospace;text-transform:uppercase;letter-spacing:.16em;font-size:clamp(10px,.8vw,13px)}
@@ -50,7 +50,7 @@ body{background:var(--ivory);color:var(--brown);font-family:Social,system-ui,san
 @media (max-width:900px),(orientation:portrait){
 body{overflow:auto}
 .wrap{display:block;height:auto}
-.left{min-height:88vh;padding:28px 22px 32px}
+.left{min-height:auto;padding:28px 22px 32px}.left:before{height:300px}.left>div:nth-child(2){margin-top:220px}
 .logo{width:150px}
 .left p{max-width:none;font-size:16px}
 .left h1{font-size:40px}
