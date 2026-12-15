@@ -47,6 +47,29 @@ body{background:var(--ivory);color:var(--brown);font-family:Social,system-ui,san
 .qr{display:flex;align-items:center;gap:1vw}
 .qr svg{width:clamp(56px,5.4vw,92px);height:auto}
 .qr .url{font-family:Satoshi;font-weight:500;font-size:clamp(14px,1.2vw,20px)}
+@media (max-width:900px),(orientation:portrait){
+body{overflow:auto}
+.wrap{display:block;height:auto}
+.left{min-height:88vh;padding:28px 22px 32px}
+.logo{width:150px}
+.left p{max-width:none;font-size:16px}
+.left h1{font-size:40px}
+.mono{font-size:11px}
+.pills{gap:8px}.pill{padding:6px 12px}
+.right{padding:28px 22px 40px;gap:22px;overflow:visible}
+.right h2{font-size:30px}
+.lede{max-width:none;font-size:16px}
+.grid{grid-template-columns:1fr 1fr;gap:10px}
+.cell{padding:12px 14px}.cell b{font-size:16px}.cell span{font-size:13px}
+.row{display:flex;flex-direction:column;gap:14px}
+.box{padding:18px}
+.why h3,.steps h3{font-size:20px}
+.why p,.steps dl{font-size:15px}
+.steps dt{font-size:11px}
+.foot{flex-direction:column-reverse;align-items:flex-start;gap:16px}
+.foot .note{max-width:none;font-size:12px}
+.qr svg{width:88px}.qr .url{font-size:18px}
+}
 </style></head>
 <body><div class="wrap">
 <section class="left">
