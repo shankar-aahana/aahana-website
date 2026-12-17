@@ -66,6 +66,7 @@
             '<li><a href="services.html">Services</a></li>' +
             '<li><a href="about.html">Dr. Mundluru</a></li>' +
             '<li><a href="journal.html">Daybreak</a></li>' +
+            '<li><a href="careers.html">Careers</a></li>' +
             '<li><a href="care.html" rel="nofollow">Care instructions</a></li>' +
           '</ul>' +
         '</div>' +

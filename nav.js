@@ -42,6 +42,7 @@
     { label: 'Prakriti',           href: 'prakriti.html' },
     { label: 'Your first visit',   href: 'first-visit.html' },
     { label: 'Location & hours',   href: 'contact.html' },
+    { label: 'Careers',            href: 'careers.html' },
     /* Open to anyone with the link, but noindex: the same instructions live
        on the treatment pages, which is where they should rank. Labelled
        "Patient" because that is who the standalone sheets are for; the
