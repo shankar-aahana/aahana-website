@@ -37,6 +37,12 @@
           '<p class="f-tagline">' + TAGLINE + '</p>' +
           '<button class="f-cta footer-waitlist" data-tally-open="' + TALLY_ID + '" data-tally-overlay="1">Join the waitlist' +
             '<svg viewBox="0 0 34 12" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M0 6h33M28 1l5 5-5 5"/></svg></button>' +
+          /* LegitScript seal: their image, their size (73x79, not scaled), linking
+             to the public verification page. Certified 17 Dec 2026. */
+          '<a class="f-seal" href="https://www.legitscript.com/websites/?checker_keywords=aahanasf.com" target="_blank" rel="noopener" title="Verify LegitScript Approval for www.aahanasf.com">' +
+            '<img src="https://static.legitscript.com/seals/52786837.png" alt="Verify LegitScript Approval for www.aahanasf.com" width="73" height="79" loading="lazy">' +
+            '<span class="f-seal-text"><span class="f-seal-k">LegitScript certified</span><span class="f-seal-v">Verify our certification</span></span>' +
+          '</a>' +
         '</div>' +
         '<div class="f-col">' +
           '<h2 ' + MONO + '>Locations</h2>' +
