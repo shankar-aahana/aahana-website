@@ -51,7 +51,7 @@
              stopgap, so nobody turns up in Dogpatch before it opens. */
           '<p class="f-loc">The clinic, opening early 2027</p>' +
           '<address>' + ADDRESS + '</address>' +
-          '<p class="f-loc">Until then, <a href="xerf.html#book">XERF in the East Bay</a></p>' +
+          '<p class="f-loc">Until then, <a href="/book">see us in Danville</a></p>' +
           '<address>' + ADDRESS2 + '</address>' +
         '</div>' +
         '<div class="f-col">' +
