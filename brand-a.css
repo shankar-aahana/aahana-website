@@ -13,20 +13,20 @@
 
 /* 1. Surfaces ----------------------------------------------------- */
 .article-hero {
-  background: linear-gradient(180deg, rgba(40,26,22,.25), rgba(40,26,22,.45)), var(--g2) center / cover !important;
+  background: linear-gradient(180deg, rgba(40,26,22,0.45), rgba(40,26,22,0.65)), var(--g2) center / cover !important;
 }
 body:not(:has(.keyband)) .article-hero {
-  background: linear-gradient(180deg, rgba(40,26,22,.35), rgba(40,26,22,.5)), var(--g3) center / cover !important;
+  background: linear-gradient(180deg, rgba(40,26,22,0.55), rgba(40,26,22,0.7)), var(--g3) center / cover !important;
 }
 .article-hero::after { opacity: 0 !important; }
 .keyband.dark:not(.tDial-band) {
-  background: linear-gradient(rgba(40,26,22,.38), rgba(40,26,22,.38)), var(--g2) 30% 60% / cover !important;
+  background: linear-gradient(rgba(40,26,22,0.58), rgba(40,26,22,0.58)), var(--g2) 30% 60% / cover !important;
 }
 .keyband.tDial-band {
-  background: linear-gradient(rgba(40,26,22,.18), rgba(40,26,22,.3)), var(--g1) center / cover !important;
+  background: linear-gradient(rgba(40,26,22,0.38), rgba(40,26,22,0.5)), var(--g1) center / cover !important;
 }
 .section-footer {
-  background: linear-gradient(180deg, rgba(40,26,22,.55), rgba(40,26,22,.72)), var(--g2) center 70% / cover !important;
+  background: linear-gradient(180deg, rgba(40,26,22,0.75), rgba(40,26,22,0.92)), var(--g2) center 70% / cover !important;
 }
 
 /* 2. Story cards -------------------------------------------------- */
@@ -195,21 +195,21 @@ body:not(:has(.keyband)) .section-cta .cta-btn { background: #463331 !important;
 /* Daybreak hero on the agency gradient */
 .journal-body ~ * , .hero:has(.hero-title) {}
 body:has(.journal-body) .hero {
-  background: linear-gradient(180deg, rgba(40,26,22,.3), rgba(40,26,22,.5)), var(--g3) center / cover !important;
+  background: linear-gradient(180deg, rgba(40,26,22,0.5), rgba(40,26,22,0.7)), var(--g3) center / cover !important;
 }
 body:has(.journal-body) .hero::before { display: none; }
 body:has(.journal-body) .hero-title { font-weight: 300 !important; }
 body:has(.journal-body) .hero-subtitle { font-family: var(--mono); letter-spacing: .16em; text-transform: uppercase; font-size: 11px; color: #C7EDA9; }
 body:has(.journal-body) .hero-subtitle { margin-top: 14px; }
 .journal-body .featured-post-body, .journal-body .small-post-body {
-  background: linear-gradient(180deg, rgba(40,26,22,0) 15%, rgba(40,26,22,.55) 50%, rgba(40,26,22,.88) 100%) !important;
+  background: linear-gradient(180deg, rgba(40,26,22,.2) 0%, rgba(40,26,22,.78) 38%, rgba(40,26,22,.94) 100%) !important;
 }
 
 /* 6. The Practice pages (about, precision, prakriti) ---------------- */
 /* heroes on the agency gradients */
-.hero-about { background: linear-gradient(180deg, rgba(40,26,22,.25), rgba(40,26,22,.5)), var(--g2) center / cover !important; }
-body:has(.together-steps) .hero { background: linear-gradient(180deg, rgba(40,26,22,.3), rgba(40,26,22,.5)), var(--g1) center / cover !important; }
-.hero-prakriti { background: linear-gradient(180deg, rgba(40,26,22,.3), rgba(40,26,22,.55)), var(--g3) center / cover !important; }
+.hero-about { background: linear-gradient(180deg, rgba(40,26,22,0.45), rgba(40,26,22,0.7)), var(--g2) center / cover !important; }
+body:has(.together-steps) .hero { background: linear-gradient(180deg, rgba(40,26,22,0.5), rgba(40,26,22,0.7)), var(--g1) center / cover !important; }
+.hero-prakriti { background: linear-gradient(180deg, rgba(40,26,22,0.5), rgba(40,26,22,0.75)), var(--g3) center / cover !important; }
 .hero-about::before, body:has(.together-steps) .hero::before, .hero-prakriti::before { display: none !important; }
 .hero-about .hero-title, body:has(.together-steps) .hero-title, .hero-prakriti .hero-title { font-weight: 300 !important; }
 .hero-about .hero-title em, body:has(.together-steps) .hero-title em, .hero-prakriti .hero-title em,
@@ -228,9 +228,9 @@ body:has(.together-steps) .hero { background: linear-gradient(180deg, rgba(40,26
 
 /* dark sections on gradients */
 .section-credentials, .section-profiles, body:has(.together-steps) .section-dark {
-  background: linear-gradient(rgba(40,26,22,.4), rgba(40,26,22,.4)), var(--g2) center / cover !important;
+  background: linear-gradient(rgba(40,26,22,0.6), rgba(40,26,22,0.6)), var(--g2) center / cover !important;
 }
-body:has(.together-steps) .section-dark:nth-of-type(odd) { background: linear-gradient(rgba(40,26,22,.32), rgba(40,26,22,.42)), var(--g1) center / cover !important; }
+body:has(.together-steps) .section-dark:nth-of-type(odd) { background: linear-gradient(rgba(40,26,22,0.52), rgba(40,26,22,0.62)), var(--g1) center / cover !important; }
 
 /* cards: rounded, warm, numbered */
 .gap-card, .research-stat, .section-light .card {
@@ -250,10 +250,10 @@ body:has(.together-steps) .section-dark:nth-of-type(odd) { background: linear-gr
 .credential-block {
   position: relative; isolation: isolate; overflow: hidden; border: 0 !important; border-radius: 22px !important;
   min-height: 300px; display: flex; flex-direction: column; justify-content: flex-end; padding: 24px !important;
-  background: linear-gradient(180deg, rgba(40,26,22,.05) 20%, rgba(40,26,22,.6)), var(--g1t) center / cover !important;
+  background: linear-gradient(180deg, rgba(40,26,22,0.25) 20%, rgba(40,26,22,0.8)), var(--g1t) center / cover !important;
 }
-.credential-block:nth-child(3n+2) { background: linear-gradient(180deg, rgba(40,26,22,.05) 20%, rgba(40,26,22,.6)), var(--g3t) center / cover !important; }
-.credential-block:nth-child(3n+3) { background: linear-gradient(180deg, rgba(40,26,22,.05) 20%, rgba(40,26,22,.6)), var(--g2t) center / cover !important; }
+.credential-block:nth-child(3n+2) { background: linear-gradient(180deg, rgba(40,26,22,0.25) 20%, rgba(40,26,22,0.8)), var(--g3t) center / cover !important; }
+.credential-block:nth-child(3n+3) { background: linear-gradient(180deg, rgba(40,26,22,0.25) 20%, rgba(40,26,22,0.8)), var(--g2t) center / cover !important; }
 .credential-label { color: rgba(238,233,218,.85) !important; }
 .credential-name { color: #C7EDA9 !important; text-transform: uppercase; letter-spacing: .02em; font-weight: 500 !important; }
 /* precision: four steps as a connected path */
@@ -325,7 +325,7 @@ body:has(.hero-about) .section-cta .btn-primary { background: #463331 !important
 /* 9. Patient care instructions: calm utility page ------------------- */
 .sheet-head {
   position: relative; border-radius: 22px; padding: 30px 30px 26px !important; margin-bottom: 26px; overflow: hidden; isolation: isolate;
-  background: linear-gradient(180deg, rgba(40,26,22,.35), rgba(40,26,22,.55)), var(--g3) center / cover;
+  background: linear-gradient(180deg, rgba(40,26,22,0.55), rgba(40,26,22,0.75)), var(--g3) center / cover;
   color: #EEE9DA;
 }
 .sheet-head * { color: #EEE9DA !important; }
@@ -351,7 +351,7 @@ body:has(.hero-about) .section-cta .btn-primary { background: #463331 !important
   display: flex; flex-direction: column; justify-content: flex-end; padding: 22px; text-decoration: none; color: #EEE9DA;
   transition: transform .35s ease, box-shadow .35s ease;
 }
-.storyCard::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(40,26,22,0) 25%, rgba(40,26,22,.55) 55%, rgba(40,26,22,.88)); }
+.storyCard::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(40,26,22,0.2) 25%, rgba(40,26,22,0.75) 55%, rgba(40,26,22,0.92)); }
 .sc-bg { position: absolute; inset: 0; z-index: -2; background: center / cover no-repeat; transition: transform .8s ease; }
 .sc-bg.g1 { background-image: var(--g1t); } .sc-bg.g2 { background-image: var(--g2t); } .sc-bg.g3 { background-image: var(--g3t); }
 .sc-tag { font-family: var(--mono); font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: rgba(238,233,218,.88); margin-bottom: 10px; }
@@ -369,22 +369,22 @@ body:has(.hero-about) .section-cta .btn-primary { background: #463331 !important
 }
 
 /* 11. Homepage and services surfaces --------------------------------- */
-.aRing-left { background: linear-gradient(180deg, rgba(40,26,22,.12), rgba(40,26,22,.3)), var(--g3) center / cover !important; }
+.aRing-left { background: linear-gradient(180deg, rgba(40,26,22,0.32), rgba(40,26,22,0.5)), var(--g3) center / cover !important; }
 .aRing-left::before { opacity: 0 !important; }
-.aDr { background: linear-gradient(180deg, rgba(40,26,22,.45), rgba(40,26,22,.6)), var(--g2) center / cover !important; }
-.sHero { background: linear-gradient(180deg, rgba(40,26,22,.4), rgba(40,26,22,.62)), var(--g2) center / cover !important; }
+.aDr { background: linear-gradient(180deg, rgba(40,26,22,0.65), rgba(40,26,22,0.8)), var(--g2) center / cover !important; }
+.sHero { background: linear-gradient(180deg, rgba(40,26,22,0.6), rgba(40,26,22,0.82)), var(--g2) center / cover !important; }
 .svCat--b {
   background:
     radial-gradient(70% 90% at 0% 0%, rgba(196,172,157,.38), transparent 60%),
     radial-gradient(55% 80% at 100% 100%, rgba(199,237,169,.28), transparent 65%),
     #E9E2D2 !important;
 }
-.svShot--ph { background: linear-gradient(180deg, rgba(40,26,22,.05), rgba(40,26,22,.45)), var(--g1t) center / cover !important; }
-.svCat:nth-of-type(odd) .svShot--ph { background: linear-gradient(180deg, rgba(40,26,22,.05), rgba(40,26,22,.45)), var(--g3t) center / cover !important; }
+.svShot--ph { background: linear-gradient(180deg, rgba(40,26,22,0.25), rgba(40,26,22,0.65)), var(--g1t) center / cover !important; }
+.svCat:nth-of-type(odd) .svShot--ph { background: linear-gradient(180deg, rgba(40,26,22,0.25), rgba(40,26,22,0.65)), var(--g3t) center / cover !important; }
 
 /* 12. Loft and referral price sheets (CSS only, markup untouched) ---- */
 body:has(.brand-mark) .hero {
-  background: linear-gradient(180deg, rgba(40,26,22,.3), rgba(40,26,22,.55)), var(--g2) center / cover !important;
+  background: linear-gradient(180deg, rgba(40,26,22,0.5), rgba(40,26,22,0.75)), var(--g2) center / cover !important;
   padding: 44px 24px 52px !important; border-radius: 0 0 28px 28px;
 }
 body:has(.brand-mark) .brand-mark, body:has(.brand-mark) .brand-rule { display: none !important; }
@@ -793,3 +793,327 @@ h3.stepsub { margin-top: 40px !important; margin-bottom: 12px !important; font-s
 
 /* PRP not offered yet (8 Dec 2026) */
 .article-hero .soon-note, .soon-note { display:block; width:fit-content; margin-top:1.1rem; padding:.45rem 1rem; border:1px solid rgba(238,233,218,.5); border-radius:18px; font-size:.85rem; letter-spacing:.02em; color:#EEE9DA !important; }
+
+/* 11. Readability floor (Shankar, 27 Dec 2026) -------------------------
+   From the visitor review: running text at least 16px, captions and
+   small print 14px, capital labels 12px, footer legal lines 13px, the
+   waitlist consent 13px, and the regular 400 weight instead of 300 for
+   anything under 20px. Generated from a measurement of every page;
+   each selector here only ever grows text, never shrinks it.        */
+.aDr-card-top,
+.aDr-kicker,
+.aDr-more,
+.aDr-spec div dt,
+.aHero-kicker,
+.aHero-meta span,
+.aHero-meta-sep,
+.aLabel,
+.aMenu-num,
+.aMenu-tags a,
+.aRing-foot,
+.aRing-tag,
+.aWait-label,
+.aWait-perks li span,
+.acc-body h3,
+.area-muscle,
+.award-org,
+.ax-x,
+.b,
+.backnav a,
+.book-btn,
+.brand-sub,
+.breadcrumb,
+.breadcrumb a,
+.btn-primary,
+.cPick-tabs button,
+.cTile-cat,
+.cTile-meta,
+.card-label,
+.category-count,
+.chevron,
+.cred-tag,
+.credential-label,
+.eyebrow,
+.f-cta,
+.f-label,
+.f-loc,
+.f-loc a,
+.f-note,
+.filter-btn,
+.glance div dt,
+.grouphead,
+.hero-subtitle,
+.jump h2,
+.lCard h3,
+.lMob-c,
+.lMob-n,
+.lNum,
+.nav-pill,
+.pPin,
+.pScan-tag,
+.partner-tag,
+.post-meta,
+.post-tag,
+.pubs-head h3,
+.refs h3,
+.related h3,
+.rl-tag,
+.sCar-count,
+.sCar-count span,
+.sCar-glass h2,
+.sCar-more,
+.sCar-thumb span,
+.sHero-link,
+.sc-more,
+.sc-tag,
+.secnum,
+.sheet-foot h2,
+.stepk,
+.storyRow-all,
+.storyRow-kicker,
+.svCat-kicker,
+.svCat-kicker span,
+.svLabel,
+.svRow-link,
+.svRow-tag,
+.svShot b,
+.tDial-k,
+.tDial-list button span,
+.takeaways h2,
+.tl-when,
+.together-step-num,
+.two-col-wide div div,
+.txlink,
+.txlink a,
+.txmeta,
+.xAxes-rows span,
+.xAxes-ticks span,
+.xBars-legend span,
+.xBars-pair span,
+.xBeam-lab,
+.xBeam-meter span,
+.xBeam-stops button,
+.xLadder-k,
+.xNote-k,
+.xNum-fig span,
+.xPaths-k,
+.xQuiz-k,
+.xQuiz-reset,
+.xSplit-k,
+.xSplit-k em,
+.xStack-chips i,
+.xStack-k,
+.xTabs-bar button,
+.xTrack-mark span,
+.xTrack-ticks span,
+.xTrack-win { font-size: 12px !important; }
+.aWait-consent,
+.cta-consent,
+.f-legal,
+.f-meaning,
+.footer-legal { font-size: 13px !important; }
+.aDr-card-note,
+.aWait-consent a,
+.article-byline,
+.article-byline strong,
+.article-byline time,
+.credential-detail,
+.cta-consent a,
+.cta-waitlist button,
+.f-seal-v,
+.fitz-matrix table caption,
+.pub-venue,
+.refs ol li,
+.soon-note,
+.xBeam figcaption,
+.xStats div span { font-size: 14px !important; }
+.aDr-pair div p,
+.aDr-spec div dd,
+.aMenu-foot p,
+.aMenu-foot p a,
+.aRing-detail p,
+.aRing-list li,
+.aRing-sub,
+.aWait-perks li,
+.body,
+.book-fallback,
+.book-fallback a,
+.card-desc,
+.care-btn span,
+.dosha-card-sanskrit,
+.dosha-quote,
+.dosha-trait-text,
+.f-col address,
+.f-list li a,
+.featured-post-excerpt,
+.fitz-name,
+.fitz-reaction,
+.fm-btn strong,
+.fm-chrom,
+.footer-ig span,
+.forpatients,
+.gap-card p,
+.gap-card p a,
+.glance div dd,
+.lCard p,
+.lMob-t,
+.lab-group p,
+.lab-marker,
+.matrix-cell,
+.pubs-head a,
+.sCar-glass p,
+.sHero-lead p,
+.section-inner div p,
+.section-inner p,
+.section-inner p a,
+.section-inner p strong,
+.small-post-excerpt,
+.svCat-intro,
+.svRow p,
+.tl-step p,
+.together-step p,
+.treats div span,
+.v-adj span,
+.v-ind span,
+.v-ok span,
+.v-risk span,
+.xAxes-legend p,
+.xAxes-legend p a,
+.xAxes-legend p b,
+.xBars-k,
+.xFig ol li,
+.xFunnel div span,
+.xPaths-n,
+.xSeries p,
+.xSeries p b,
+.xStrip li,
+div dd a,
+div span a,
+div span strong { font-size: 16px !important; }
+.aDr-card-note,
+.aDr-pair div p,
+.aMenu-foot p,
+.aMenu-foot p a,
+.acc-body p,
+.acc-body p a,
+.acc-body ul li,
+.area-dose,
+.area-note,
+.article-byline,
+.article-byline time,
+.article-dek,
+.article-dek a,
+.article-inner p a,
+.asks li span,
+.book-fallback,
+.book-fallback a,
+.book-inline,
+.book-link,
+.book-note,
+.book-note a,
+.card-desc,
+.care-btn span,
+.care-sheet a,
+.credential-detail,
+.cta-consent,
+.cta-consent a,
+.cta-desc,
+.cta-inner p,
+.detail-group p,
+.disclaimer,
+.f-col address,
+.f-legal,
+.f-list li a,
+.f-meaning,
+.fitz-reaction,
+.fm-hint,
+.footer-ig span,
+.footer-legal,
+.glance div dd,
+.hero-desc,
+.hero-sub,
+.hero-subtitle,
+.hint-narrow,
+.hint-wide,
+.keyband p a,
+.lCard p,
+.lNum,
+.lab-group p,
+.post-meta,
+.refs ol li,
+.role-kind,
+.sHero-lead p,
+.section-inner div p,
+.small-post-excerpt,
+.svCat-intro,
+.svRow p,
+.svRow-note,
+.tDial-center p,
+.takeaways ul li,
+.tl-step p,
+.together-step p,
+.together-step-num,
+.treats div span,
+.vs-hint,
+.xAxes-legend p,
+.xAxes-legend p a,
+.xBand p a,
+.xBeam-text,
+.xLadder li p,
+.xNote p,
+.xNote p a,
+.xNote p em,
+.xNum-body p,
+.xSeries p,
+.xSplit-a p,
+.xSplit-a p a,
+.xSplit-b p,
+.xSplit-b p a,
+.xStack-row p,
+.xStack-row p a,
+.xTabs-panel p,
+.xTrack p,
+div dd a,
+ol li em,
+ul li em { font-weight: 400 !important; }
+
+/* 12. Contrast and tap targets (Shankar, 27 Dec 2026) ---------------------
+   Light text on the photo and gradient grounds goes to near-solid ivory
+   (the grounds themselves were darkened above), small brown labels on the
+   tinted Services bands go a step darker, and small links get a 44px tap
+   area on phones. The Fitzpatrick scale on Prakriti drops to three across
+   on phones so the larger labels fit.                                     */
+.journal-body .post-tag,
+.journal-body .post-meta,
+.journal-body .featured-post-excerpt,
+.journal-body .small-post-excerpt,
+.aDr-pair p:not(.aDr-kicker),
+.aDr-card-note,
+.aDr-spec dd,
+.card-desc,
+.credential-label,
+.credential-detail,
+.hero-sub,
+.hero-desc,
+.section-dark p,
+.sHero p,
+.fitz-name,
+.fitz-reaction,
+.fitz-label,
+.dosha-row-label { color: rgba(238,233,218,.96) !important; }
+.svCat--b .svRow-tag,
+.svCat--b .svCat-kicker { color: #5C4335 !important; }
+.fitz-scale { gap: 10px; }
+@media (max-width: 700px) {
+  .fitz-scale { grid-template-columns: repeat(3, 1fr) !important; }
+}
+@media (max-width: 860px) {
+  .aMenu-tags { gap: 0 18px !important; }
+  .aMenu-tags a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 !important; }
+  .f-loc a,
+  .footer-legal,
+  .f-list li a { display: inline-flex; align-items: center; min-height: 44px; }
+}
+@media (max-width: 360px) {
+  .fm-row td span { font-size: 14px !important; }
+}

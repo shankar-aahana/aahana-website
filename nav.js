@@ -170,7 +170,7 @@
           '</div>' +
         '</li>' +
         '<li class="nav-item">' +
-          '<a class="nav-link" href="#" onclick="toggleNav(event)" aria-haspopup="true" aria-expanded="false">Daybreak <span class="chevron" aria-hidden="true">▾</span></a>' +
+          '<a class="nav-link" href="#" onclick="toggleNav(event)" aria-haspopup="true" aria-expanded="false">Daybreak articles <span class="chevron" aria-hidden="true">▾</span></a>' +
           '<div class="dropdown">' +
             '<a class="dropdown-item lead" href="' + DAYBREAK_MAIN.href + '">' + DAYBREAK_MAIN.label + '</a>' +
             '<div class="dropdown-divider"></div>' +
@@ -194,7 +194,7 @@
         '<div class="mobile-panel main" id="mobilePanelMain">' +
           '<button class="mobile-panel-item" onclick="showSubmenu(\'practice\')">The Practice <span class="arrow">›</span></button>' +
           '<button class="mobile-panel-item" onclick="showSubmenu(\'services\')">Services <span class="arrow">›</span></button>' +
-          '<button class="mobile-panel-item" onclick="showSubmenu(\'journal\')">Daybreak <span class="arrow">›</span></button>' +
+          '<button class="mobile-panel-item" onclick="showSubmenu(\'journal\')">Daybreak articles <span class="arrow">›</span></button>' +
         '</div>' +
         '<div class="mobile-panel" id="mobilePanelPractice">' +
           '<button class="mobile-panel-back" onclick="hideSubmenu()"><span class="back-arrow">‹</span> Back</button>' +
@@ -208,7 +208,7 @@
         '</div>' +
         '<div class="mobile-panel" id="mobilePanelJournal">' +
           '<button class="mobile-panel-back" onclick="hideSubmenu()"><span class="back-arrow">‹</span> Back</button>' +
-          '<div class="mobile-panel-title">Daybreak</div>' +
+          '<div class="mobile-panel-title">Daybreak articles</div>' +
           '<a class="lead" href="' + DAYBREAK_MAIN.href + '">' + DAYBREAK_MAIN.label + '</a>' +
           '<span class="mobile-panel-label">Browse by category</span>' +
           panelItems(DAYBREAK_CATEGORIES) +
