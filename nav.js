@@ -170,7 +170,7 @@
           '</div>' +
         '</li>' +
         '<li class="nav-item">' +
-          '<a class="nav-link" href="#" onclick="toggleNav(event)" aria-haspopup="true" aria-expanded="false">Daybreak articles <span class="chevron" aria-hidden="true">▾</span></a>' +
+          '<a class="nav-link" href="#" onclick="toggleNav(event)" aria-haspopup="true" aria-expanded="false">Daybreak<span class="nav-more"> articles</span> <span class="chevron" aria-hidden="true">▾</span></a>' +
           '<div class="dropdown">' +
             '<a class="dropdown-item lead" href="' + DAYBREAK_MAIN.href + '">' + DAYBREAK_MAIN.label + '</a>' +
             '<div class="dropdown-divider"></div>' +

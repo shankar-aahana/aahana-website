@@ -80,7 +80,8 @@
   }
   .aHero-copy {
     left: clamp(22px, 3vw, 44px); bottom: clamp(26px, 4vw, 52px);
-    max-width: min(760px, 52vw);
+    /* Stops short of the wordmark, which starts at about 42% of the width. */
+    max-width: min(760px, calc(39vw - 24px));
   }
   .aHero-title {
     margin: 0 0 12px; font-size: clamp(22px, 1.9vw, 28px); font-weight: 500;
@@ -1238,10 +1239,10 @@ body {
     ]
   }
   </script>
-  <link rel="stylesheet" href="brand-a.css?v=43">
+  <link rel="stylesheet" href="brand-a.css?v=44">
 </head>
 <body>
-<script src="nav.js?v=20261227"></script>
+<script src="nav.js?v=20261227b"></script>
 
 <!-- NAV -->
 
@@ -1307,7 +1308,7 @@ body {
       <button class="aRing-step" type="button" data-i="3" style="--x:18%;--y:73%" aria-pressed="false"><span>04</span>Guided by what you need.</button>
       <div class="aRing-detail" aria-live="polite">
         <p class="is-on">Dr. Mundluru takes your history and goals, then Aura 3D imaging maps your skin and facial structure. Nothing is recommended until we have looked.</p>
-        <p>Devices suited to all six Fitzpatrick skin types, the scale doctors use for skin tone. A Prakriti assessment, the Ayurvedic view of how your skin is built, and testing only where it would change the plan.</p>
+        <p>Devices suited to all six Fitzpatrick skin types. A Prakriti assessment of how your skin is built, and testing only where it would change the plan.</p>
         <p>Your clinical data, skin tone and goals become one plan: which treatments, in what order, how far apart. Explained clearly.</p>
         <p>Repeat imaging at around six months measures what changed, and the plan evolves with you, visit after visit.</p>
       </div>
