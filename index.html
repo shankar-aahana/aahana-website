@@ -252,8 +252,8 @@
   .aMenu { background: var(--ivory); padding: clamp(80px, 10vw, 150px) 22px; }
   .aMenu-inner { max-width: 1240px; margin: 0 auto; }
   .aMenu-head {
-    display: grid; grid-template-columns: 1fr 1fr; gap: 12px clamp(40px, 6vw, 100px); align-items: end;
-    margin-bottom: clamp(36px, 4.5vw, 64px);
+    display: grid; grid-template-columns: 1fr; gap: 14px; align-items: end;
+    margin-bottom: clamp(32px, 4vw, 52px);
   }
   .aMenu-head .aLabel { grid-column: 1 / -1; margin-bottom: 0; }
   .aMenu-title {
@@ -277,7 +277,7 @@
   .aMenu-name {
     display: inline-flex; align-items: center; gap: 18px; width: fit-content;
     font-size: clamp(24px, 2.4vw, 34px); font-weight: 300; line-height: 1.1; letter-spacing: -.02em;
-    color: rgba(70,51,49,.6); text-decoration: none; transition: color .3s ease;
+    color: #6B574C; text-decoration: none; transition: color .3s ease;
   }
   .aMenu-name svg { width: 34px; height: 12px; opacity: 0; transform: translateX(-10px); transition: opacity .3s ease, transform .3s ease; }
   .aMenu-tags { display: flex; flex-wrap: wrap; gap: 6px 18px; }
@@ -287,7 +287,7 @@
     text-decoration: none; padding: 3px 0; border-bottom: 1px solid transparent;
   }
   .aMenu-tags a:hover { color: #463331; border-bottom-color: #463331; }
-  .aMenu-row.is-on .aMenu-name { color: #463331; }
+  .aMenu-row.is-on .aMenu-name { color: #2E201E; font-weight: 400; }
   .aMenu-row.is-on .aMenu-name svg { opacity: 1; transform: none; }
   .aMenu-name:focus-visible { outline: 2px solid #7A5741; outline-offset: 4px; border-radius: 4px; }
   .aMenu-pic { display: none; }
@@ -1267,7 +1267,7 @@ body {
     <p class="aHero-kicker">Every skin, considered.</p>
     <div class="aHero-copy">
       <h1 class="aHero-title">Honest care, beautifully delivered.</h1>
-      <p class="aHero-lead">Every device is chosen for the skin it will care for, across every tone. Every plan is designed to evolve with you, visit after visit. Feeling like yourself deserves care you can trust.</p>
+      <p class="aHero-lead">Physician-led medical aesthetics in San Francisco. Injectables, lasers, and skin care designed for every skin tone and identity.</p>
       <p class="aHero-meta">
         <span>2175 3rd Street, Unit C1 &middot; San Francisco</span>
         <span class="aHero-meta-sep" aria-hidden="true">&middot;</span>
@@ -1307,7 +1307,7 @@ body {
       <button class="aRing-step" type="button" data-i="3" style="--x:18%;--y:73%" aria-pressed="false"><span>04</span>Guided by what you need.</button>
       <div class="aRing-detail" aria-live="polite">
         <p class="is-on">Dr. Mundluru takes your history and goals, then Aura 3D imaging maps your skin and facial structure. Nothing is recommended until we have looked.</p>
-        <p>Only devices proven safe on all six Fitzpatrick skin types. A Prakriti assessment of how your skin is built, and testing only where it would change the plan.</p>
+        <p>Devices suited to all six Fitzpatrick skin types. A Prakriti assessment of how your skin is built, and testing only where it would change the plan.</p>
         <p>Your clinical data, skin tone and goals become one plan: which treatments, in what order, how far apart. Explained clearly.</p>
         <p>Repeat imaging at around six months measures what changed, and the plan evolves with you, visit after visit.</p>
       </div>
@@ -1315,7 +1315,7 @@ body {
 
     <ol class="aRing-list">
       <li><span>01</span><strong>Examined first. Recommended second.</strong> Dr. Mundluru takes your history and goals, then Aura 3D imaging maps your skin and facial structure. Nothing is recommended until we have looked.</li>
-      <li><span>02</span><strong>Specific to your skin.</strong> Only devices proven safe on all six Fitzpatrick skin types. A Prakriti assessment of how your skin is built, and testing only where it would change the plan.</li>
+      <li><span>02</span><strong>Specific to your skin.</strong> Devices suited to all six Fitzpatrick skin types. A Prakriti assessment of how your skin is built, and testing only where it would change the plan.</li>
       <li><span>03</span><strong>A plan designed around you.</strong> Your clinical data, skin tone and goals become one plan: which treatments, in what order, how far apart.</li>
       <li><span>04</span><strong>Guided by what you need.</strong> Repeat imaging at around six months measures what changed, and the plan evolves with you.</li>
     </ol>
@@ -1345,7 +1345,6 @@ body {
     <div class="aMenu-head">
       <p class="aLabel reveal">What we offer</p>
       <h2 class="aMenu-title reveal" id="menu-title">Five disciplines. <em>One plan.</em></h2>
-      <p class="aMenu-lead reveal">Every plan starts with diagnostics and draws on whichever of these your skin needs, in the order it needs them.</p>
     </div>
     <div class="aMenu-body">
       <ol class="aMenu-list" data-menu>
@@ -1448,8 +1447,8 @@ body {
       <div class="aDr-pair reveal">
         <div>
           <p class="aDr-kicker">Who treats you</p>
-          <p>Dr. Mundluru performs every injectable. Every other treatment, including
-             Hydrafacial and VI Peel, is delivered under his direct clinical oversight.</p>
+          <p>Dr. Mundluru oversees every treatment plan. Injectables, lasers, and skin treatments
+             are all delivered under his clinical direction.</p>
         </div>
         <div>
           <p class="aDr-kicker">Who it is for</p>
@@ -1466,7 +1465,7 @@ body {
         <div><dt>MD</dt><dd>Boston University School of Medicine</dd></div>
         <div><dt>MBA</dt><dd>The Wharton School</dd></div>
         <div><dt>BS</dt><dd>Duke University</dd></div>
-        <div><dt>Board</dt><dd>Board-certified physician</dd></div>
+        <div><dt>Board</dt><dd>Board-certified, American Board of Internal Medicine</dd></div>
         <div><dt>Focus</dt><dd>Precision aesthetics, skin of color, all gender identities</dd></div>
       </dl>
       <p class="aDr-card-note">Physician, health-technology advisor, and former executive in
@@ -1489,12 +1488,10 @@ body {
       <h2 class="aWait-head" id="wait-title"><span>Opening early</span> <strong>2027</strong></h2>
     </div>
     <div class="aWait-side reveal">
-      <p class="aWait-lead">Be the first to know. Join the waitlist for early access and
-         exclusive benefits for our first patients.</p>
+      <p class="aWait-lead">Be the first to know when we open.</p>
       <ul class="aWait-perks">
         <li><span>01</span>Early access to booking</li>
         <li><span>02</span>Exclusive benefits for our first patients</li>
-        <li><span>03</span>2175 3rd Street, Unit C1, San Francisco</li>
       </ul>
       <button class="aWait-cta" data-tally-open="kdJBYJ" data-tally-overlay="1">Join the waitlist
         <svg viewBox="0 0 34 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M0 6h33M28 1l5 5-5 5"/></svg></button>
