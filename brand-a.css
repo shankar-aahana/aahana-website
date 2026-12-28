@@ -1117,3 +1117,8 @@ ul li em { font-weight: 400 !important; }
 @media (max-width: 360px) {
   .fm-row td span { font-size: 14px !important; }
 }
+/* Long-form body text on article-style pages (First visit, Contact,
+   Careers, the articles) and the homepage practice intro: regular weight. */
+.article-inner p,
+.article-inner li,
+.aDr-intro { font-weight: 400 !important; }
