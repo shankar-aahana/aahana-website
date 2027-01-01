@@ -316,6 +316,55 @@
   <link rel="stylesheet" href="nav.css?v=20261130">
   <link rel="stylesheet" href="service.css?v=20261130e">
   <link rel="stylesheet" href="footer.css?v=20261220">
+  <style>
+    .book-buttons { display: flex; flex-wrap: wrap; gap: 14px; margin: 32px 0 0; }
+    .book-btn {
+      font-family: 'Satoshi', sans-serif;
+      font-size: 13px; font-weight: 500; letter-spacing: .14em;
+      text-transform: uppercase;
+      padding: 16px 32px; border-radius: 2px;
+      border: 1px solid var(--ivory);
+      background: var(--ivory); color: var(--deep);
+      cursor: pointer; transition: opacity .2s, background .2s;
+    }
+    .book-btn:hover { opacity: .85; }
+    .book-btn.ghost { background: transparent; color: var(--ivory); }
+    .book-btn.ghost:hover { background: rgba(238, 233, 218,.12); opacity: 1; }
+    /* The booking band sits on the light tint, between two dark bands, so its
+       buttons invert: filled espresso for the primary, outlined for the other. */
+    #book .book-btn { background: var(--espresso); color: var(--ivory); border-color: var(--espresso); }
+    #book .book-btn.ghost { background: transparent; color: #7A5741; border-color: rgba(122, 87, 65,.5); }
+    #book .book-btn.ghost:hover { background: rgba(122, 87, 65,.07); border-color: #7A5741; opacity: 1; }
+    #book .book-note { font-size: 16px; margin-top: 28px; }
+    #book .book-fallback { font-size: 13px; margin-top: 18px; color: #5A4036; }
+    #book .book-fallback a { color: #7A5741; }
+    .hero-book { margin-top: 34px; }
+    .hero-book-note { font-size: 14px; line-height: 1.6; color: rgba(238, 233, 218,.86); margin: 14px 0 0; }
+    .hero-book-note a { color: #E3DAC8; text-decoration: underline; text-underline-offset: 3px; }
+    .book-inline { font-size: 16px; }
+    .book-link {
+      background: none; border: 0; padding: 0; font: inherit;
+      color: #7A5741; cursor: pointer;
+      border-bottom: 1px solid rgba(122, 87, 65,.45);
+    }
+    .book-link:hover { border-bottom-color: #7A5741; }
+    .cta-book { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-top: 10px; }
+    /* Same booking controls as xerf.html (1 Jan 2027): the consultation
+       leads, the single treatment sits under it. */
+    .book-alts { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 14px; }
+    .cta-book + .book-alts { justify-content: center; }
+    .cta-waitlist { margin: 28px 0 0; }
+    .cta-waitlist button {
+      background: none; border: 0; padding: 0;
+      font-family: 'Satoshi', sans-serif; font-size: 13px;
+      color: rgba(238, 233, 218,.86); cursor: pointer;
+      border-bottom: 1px solid rgba(238, 233, 218,.40);
+    }
+    .cta-waitlist button:hover { color: var(--ivory); border-bottom-color: var(--ivory); }
+    @media (max-width: 560px) { .book-btn { width: 100%; } }
+    /* Booking buttons are links (as on live since 3 Dec): drawn exactly as the buttons were. */
+    a.book-btn { display: inline-block; box-sizing: border-box; text-align: center; text-decoration: none; line-height: normal; }
+  </style>
   <link rel="stylesheet" href="brand-a.css?v=46">
   <link rel="stylesheet" href="article-a.css?v=20">
 </head>
@@ -330,6 +379,15 @@
     <div class="breadcrumb"><a href="services.html">Services</a> &middot; Lasers &amp; devices</div>
     <h1 class="article-title">Aerolase Neo Elite</h1>
     <p class="article-dek">A 1064&nbsp;nm Nd:YAG laser, cleared for all six Fitzpatrick types. Chosen first, deliberately, because it is the platform that treats every skin tone safely.</p>
+    <div class="hero-book">
+      <div class="book-buttons">
+        <a class="book-btn" href="/book/aerolase">Book a complimentary consultation</a>
+      </div>
+      <div class="book-alts">
+        <a class="book-btn ghost" href="/book/aerolase">A single treatment</a>
+      </div>
+      <p class="hero-book-note">Consultations are complimentary for now, in person with Dr.&nbsp;Mundluru, while the San Francisco clinic is being built. Everything runs at our Danville satellite in the East Bay. <a href="#book">What is on offer</a>.</p>
+    </div>
   <figure class="hero-media"><img src="tx-aerolase-neo-elite-hero.jpg" alt="A laser treatment along the jawline, patient wearing eye protection" width="880" height="1100" fetchpriority="high"></figure>
 </div>
 </section>
@@ -470,8 +528,26 @@
 
     <figure class="photo-band reveal"><img src="tx-aerolase-neo-elite-band.jpg" alt="Close view of deep brown skin along the brow and nose in sunlight" loading="lazy" width="1800" height="648"></figure>
 
-<div class="keyband dark reveal">
+<div class="keyband reveal" id="book">
       <div class="keylabel"><span class="keynum">03</span></div>
+      <h2>Book Aerolase in Danville</h2>
+
+      <p>The San Francisco clinic is still being built. Aerolase is running now at our satellite location in the East Bay, at 125 Railroad&nbsp;Avenue, Suite&nbsp;206, Danville, CA&nbsp;94526, and you can book it here.</p>
+
+      <div class="book-buttons">
+        <a class="book-btn" href="/book/aerolase">Book a complimentary consultation</a>
+      </div>
+      <div class="book-alts">
+        <a class="book-btn ghost" href="/book/aerolase">A single treatment</a>
+      </div>
+
+      <p class="book-note"><strong>Not sure? Start with the consultation.</strong> Complimentary while the San Francisco clinic is being built, in person with Dr.&nbsp;Mundluru. He will look at your skin, say how many sessions you are likely to need, and tell you if Aerolase is not right for you. For a virtual consultation, email <a href="mailto:hello@aahanaskin.com">hello@aahanaskin.com</a>.</p>
+
+      <p class="book-fallback">If booking does not open, text or call <a href="tel:+14156917603">415-691-7603</a> and we will book it for you.</p>
+    </div>
+
+    <div class="keyband dark reveal">
+      <div class="keylabel"><span class="keynum">04</span></div>
       <div class="detail-group">
       <h2>Before, during and after</h2>
       <p>This is the protocol we actually follow. Open any of these to read it before booking, or again the week of your appointment.</p>
@@ -702,9 +778,15 @@
 <!-- CTA -->
 <section class="section-cta">
   <div class="cta-inner">
-    <div class="cta-title">Care built for the skin you actually have</div>
-    <p class="cta-desc">Aahana opens in early 2027 in San Francisco's Dogpatch. Physician-led, with a device stack chosen to treat the full range of skin.</p>
-    <button data-tally-open="kdJBYJ" data-tally-overlay="1" class="cta-btn">Join the waitlist</button>
+    <div class="cta-title">Book Aerolase in Danville</div>
+    <p class="cta-desc">Running now at our satellite location in the East Bay while the San Francisco clinic is being built. Physician-led, with a device stack chosen to treat the full range of skin.</p>
+    <div class="cta-book">
+      <a class="book-btn" href="/book/aerolase">Book a complimentary consultation</a>
+    </div>
+    <div class="book-alts">
+      <a class="book-btn ghost" href="/book/aerolase">A single treatment</a>
+    </div>
+    <p class="cta-waitlist"><button type="button" data-tally-open="kdJBYJ" data-tally-overlay="1">Or join the waitlist for San Francisco</button></p>
   </div>
 </section></main>
 
